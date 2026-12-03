@@ -1,0 +1,33 @@
+{
+  "name": "sellerlens",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vitest run",
+    "test:e2e": "node run-browser-tests.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "lucide-react": "0.468.0",
+    "recharts": "2.15.4"
+  },
+  "devDependencies": {
+    "vite": "6.4.3",
+    "typescript": "5.8.3",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "vitest": "3.2.6",
+    "eslint": "9.39.1",
+    "typescript-eslint": "8.48.0",
+    "@playwright/test": "1.56.1",
+    "tailwindcss": "3.4.17",
+    "autoprefixer": "10.4.21",
+    "postcss": "8.5.6"
+  }
+}

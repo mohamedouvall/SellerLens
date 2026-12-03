@@ -1,0 +1,7 @@
+﻿sku,product_name,category,marketplace,selling_price,product_cost,commission_rate,shipping_cost,packaging_cost,advertising_cost,other_costs,discount_rate,payment_processing_rate,fixed_transaction_fee,currency,return_cost,target_profit,target_margin
+DEMO-101,Wireless headphones,Electronics,Trendyol,500,200,15,40,10,25,0,0,0,0,TRY,0,0,20
+DEMO-102,Stoneware mug,Home,Hepsiburada,150,95,15,30,8,8,0,0,0,0,TRY,0,0,20
+DEMO-103,Canvas backpack,Accessories,Amazon Türkiye,680,330,10,35,12,25,0,0,0,0,TRY,0,0,20
+DEMO-104,USB-C cable,Electronics,n11,100,65,10,20,5,0,0,0,0,0,TRY,0,0,20
+DEMO-105,Desk lamp,Home,Independent store,420,275,14,30,10,12,0,0,0,0,TRY,0,0,20
+DEMO-106,Steel water bottle,Outdoors,Custom marketplace,280,125,12,28,8,16,0,0,0,0,TRY,0,0,20
